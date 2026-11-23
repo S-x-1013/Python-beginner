@@ -1,0 +1,5 @@
+first=int(input("输入首项："))
+ratio=int(input("输入公比（！=1，<36）:"))
+n=int(input("输入项数n："))
+total=int(first*(1-ratio**n)/(1-ratio))
+print("前n项的和：",total)
