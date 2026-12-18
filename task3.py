@@ -1,7 +1,5 @@
-s=input("输入字符串：")
-count_dict={}
-for ch in s:
-    count_dict[ch]=count_dict.get(ch,0)+1
-max_char=max(count_dict,key=count_dict.get)
-max_times=count_dict[max_char]
-print(f"出现最多的字符：{max_char}，次数：{max_times}")
+s = input("请输入要追加的内容：")
+f = open("test1.txt", "a", encoding="utf-8")
+f.write(s + "\n")
+f.close()
+print("追加完成")
